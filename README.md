@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm David Galiata 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Director+of+Security+Engineering+%40+Aquia;Securing+cloud+and+AI+systems;Building+secure+by+design+systems,+that+move+fast" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Director+of+Security+Engineering+%40+Aquia;Securing+cloud+and+AI+systems;Building+secure+by+design+systems+that+move+fast" alt="Typing headline" />
 </p>
 
 <p align="center">
